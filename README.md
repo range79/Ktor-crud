@@ -25,6 +25,9 @@ Here's a list of features included in this project:
 
 ## Building & Running
 
+### You need first docker and docker compose installed then run it for posgresql
+```docker-compose up```
+
 To build or run the project, use one of the following tasks:
 
 | Task                                    | Description                                                          |
